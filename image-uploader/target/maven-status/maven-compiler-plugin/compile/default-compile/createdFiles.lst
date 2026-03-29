@@ -1,0 +1,9 @@
+com/imageuploader/handler/UploadImageHandler.class
+com/imageuploader/handler/DownloadImageHandler.class
+com/imageuploader/model/ImageMetadata.class
+com/imageuploader/service/DynamoDBService.class
+com/imageuploader/model/ApiResponse.class
+com/imageuploader/util/ResponseBuilder.class
+com/imageuploader/handler/GetImageHandler.class
+com/imageuploader/handler/ListImagesHandler.class
+com/imageuploader/service/S3Service.class
